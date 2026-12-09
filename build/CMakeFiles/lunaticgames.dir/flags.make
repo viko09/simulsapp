@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP
 
-CXX_INCLUDES = -I/Users/vicoluna/CLionProjects/lunaticgames -I/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src -I/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/include
+CXX_INCLUDES = -I/Users/vicoluna/lunasrepo/simulsapp -I/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src -I/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/include
 
 CXX_FLAGS = -g -std=c++17
 

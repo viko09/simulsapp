@@ -53,10 +53,10 @@ RM = /usr/local/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/vicoluna/CLionProjects/lunaticgames
+CMAKE_SOURCE_DIR = /Users/vicoluna/lunasrepo/simulsapp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/vicoluna/CLionProjects/lunaticgames/build
+CMAKE_BINARY_DIR = /Users/vicoluna/lunasrepo/simulsapp/build
 
 # Utility rule file for uninstall.
 
@@ -67,7 +67,7 @@ include _deps/raylib-build/CMakeFiles/uninstall.dir/compiler_depend.make
 include _deps/raylib-build/CMakeFiles/uninstall.dir/progress.make
 
 _deps/raylib-build/CMakeFiles/uninstall:
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build && /usr/local/bin/cmake -P /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build/cmake_uninstall.cmake
+	cd /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build && /usr/local/bin/cmake -P /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build/cmake_uninstall.cmake
 
 _deps/raylib-build/CMakeFiles/uninstall.dir/codegen:
 .PHONY : _deps/raylib-build/CMakeFiles/uninstall.dir/codegen
@@ -81,10 +81,10 @@ _deps/raylib-build/CMakeFiles/uninstall.dir/build: uninstall
 .PHONY : _deps/raylib-build/CMakeFiles/uninstall.dir/build
 
 _deps/raylib-build/CMakeFiles/uninstall.dir/clean:
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build && $(CMAKE_COMMAND) -P CMakeFiles/uninstall.dir/cmake_clean.cmake
+	cd /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build && $(CMAKE_COMMAND) -P CMakeFiles/uninstall.dir/cmake_clean.cmake
 .PHONY : _deps/raylib-build/CMakeFiles/uninstall.dir/clean
 
 _deps/raylib-build/CMakeFiles/uninstall.dir/depend:
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/vicoluna/CLionProjects/lunaticgames /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src /Users/vicoluna/CLionProjects/lunaticgames/build /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build/CMakeFiles/uninstall.dir/DependInfo.cmake "--color=$(COLOR)" uninstall
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/vicoluna/lunasrepo/simulsapp /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src /Users/vicoluna/lunasrepo/simulsapp/build /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build/CMakeFiles/uninstall.dir/DependInfo.cmake "--color=$(COLOR)" uninstall
 .PHONY : _deps/raylib-build/CMakeFiles/uninstall.dir/depend
 

@@ -1,6 +1,6 @@
 _deps/raylib-build/raylib/CMakeFiles/raylib.dir/utils.c.o: \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/utils.c \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/raylib.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/utils.c \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/raylib.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_header_macro.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h \
@@ -9,8 +9,8 @@ _deps/raylib-build/raylib/CMakeFiles/raylib.dir/utils.c.o: \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___va_copy.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_copy.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdbool.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/config.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/utils.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/config.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/utils.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/stdlib.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_stdlib.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Availability.h \

@@ -53,10 +53,10 @@ RM = /usr/local/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/vicoluna/CLionProjects/lunaticgames
+CMAKE_SOURCE_DIR = /Users/vicoluna/lunasrepo/simulsapp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/vicoluna/CLionProjects/lunaticgames/build
+CMAKE_BINARY_DIR = /Users/vicoluna/lunasrepo/simulsapp/build
 
 # Utility rule file for update_mappings.
 
@@ -67,8 +67,8 @@ include _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.d
 include _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/progress.make
 
 _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Updating gamepad mappings from upstream repository"
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src && /usr/local/bin/cmake -P /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/CMake/GenerateMappings.cmake mappings.h.in mappings.h
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Updating gamepad mappings from upstream repository"
+	cd /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src && /usr/local/bin/cmake -P /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/CMake/GenerateMappings.cmake mappings.h.in mappings.h
 
 _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/codegen:
 .PHONY : _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/codegen
@@ -82,10 +82,10 @@ _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/build
 .PHONY : _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/build
 
 _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/clean:
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build/raylib/external/glfw/src && $(CMAKE_COMMAND) -P CMakeFiles/update_mappings.dir/cmake_clean.cmake
+	cd /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build/raylib/external/glfw/src && $(CMAKE_COMMAND) -P CMakeFiles/update_mappings.dir/cmake_clean.cmake
 .PHONY : _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/clean
 
 _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/depend:
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/vicoluna/CLionProjects/lunaticgames /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src /Users/vicoluna/CLionProjects/lunaticgames/build /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build/raylib/external/glfw/src /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/DependInfo.cmake "--color=$(COLOR)" update_mappings
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/vicoluna/lunasrepo/simulsapp /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src /Users/vicoluna/lunasrepo/simulsapp/build /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build/raylib/external/glfw/src /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/DependInfo.cmake "--color=$(COLOR)" update_mappings
 .PHONY : _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/depend
 

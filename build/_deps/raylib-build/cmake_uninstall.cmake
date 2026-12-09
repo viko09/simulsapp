@@ -1,8 +1,8 @@
-if(NOT EXISTS "/Users/vicoluna/CLionProjects/lunaticgames/build/install_manifest.txt")
-  message(FATAL_ERROR "Cannot find install manifest: /Users/vicoluna/CLionProjects/lunaticgames/build/install_manifest.txt")
+if(NOT EXISTS "/Users/vicoluna/lunasrepo/simulsapp/build/install_manifest.txt")
+  message(FATAL_ERROR "Cannot find install manifest: /Users/vicoluna/lunasrepo/simulsapp/build/install_manifest.txt")
 endif()
 
-file(READ "/Users/vicoluna/CLionProjects/lunaticgames/build/install_manifest.txt" files)
+file(READ "/Users/vicoluna/lunasrepo/simulsapp/build/install_manifest.txt" files)
 string(REGEX REPLACE "\n" ";" files "${files}")
 foreach(file ${files})
   message(STATUS "Uninstalling $ENV{DESTDIR}${file}")

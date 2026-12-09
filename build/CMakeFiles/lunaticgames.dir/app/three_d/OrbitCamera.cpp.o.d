@@ -1,7 +1,7 @@
 CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o: \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/three_d/OrbitCamera.cpp \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/three_d/OrbitCamera.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/raylib.h \
+  /Users/vicoluna/lunasrepo/simulsapp/app/three_d/OrbitCamera.cpp \
+  /Users/vicoluna/lunasrepo/simulsapp/app/three_d/OrbitCamera.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/raylib.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_header_macro.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h \

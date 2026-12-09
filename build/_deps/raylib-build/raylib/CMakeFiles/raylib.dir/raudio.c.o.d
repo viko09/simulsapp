@@ -1,6 +1,6 @@
 _deps/raylib-build/raylib/CMakeFiles/raylib.dir/raudio.c.o: \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/raudio.c \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/raylib.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/raudio.c \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/raylib.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_header_macro.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h \
@@ -9,9 +9,9 @@ _deps/raylib-build/raylib/CMakeFiles/raylib.dir/raudio.c.o: \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___va_copy.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_copy.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdbool.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/config.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/utils.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/miniaudio.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/config.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/utils.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/miniaudio.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/stddef.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_header_macro.h \
@@ -347,10 +347,10 @@ _deps/raylib-build/raylib/CMakeFiles/raylib.dir/raudio.c.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUMIDIController.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/CoreAudioClock.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioSession.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/dr_wav.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/stb_vorbis.c \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/dr_mp3.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/qoa.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/qoaplay.c \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/jar_xm.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/jar_mod.h
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/dr_wav.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/stb_vorbis.c \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/dr_mp3.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/qoa.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/qoaplay.c \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/jar_xm.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/jar_mod.h

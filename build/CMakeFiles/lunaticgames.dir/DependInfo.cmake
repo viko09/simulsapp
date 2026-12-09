@@ -8,13 +8,14 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/vicoluna/CLionProjects/lunaticgames/app/SimulationFactory.cpp" "CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o.d"
-  "/Users/vicoluna/CLionProjects/lunaticgames/app/optics/LaserSimulation.cpp" "CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o.d"
-  "/Users/vicoluna/CLionProjects/lunaticgames/app/optics/LaserSimulation3D.cpp" "CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o.d"
-  "/Users/vicoluna/CLionProjects/lunaticgames/app/three_d/OrbitCamera.cpp" "CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o.d"
-  "/Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation.cpp" "CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o.d"
-  "/Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation3D.cpp" "CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o.d"
-  "/Users/vicoluna/CLionProjects/lunaticgames/main.cpp" "CMakeFiles/lunaticgames.dir/main.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/main.cpp.o.d"
+  "/Users/vicoluna/lunasrepo/simulsapp/app/SimulationFactory.cpp" "CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o.d"
+  "/Users/vicoluna/lunasrepo/simulsapp/app/optics/LaserSimulation.cpp" "CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o.d"
+  "/Users/vicoluna/lunasrepo/simulsapp/app/optics/LaserSimulation3D.cpp" "CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o.d"
+  "/Users/vicoluna/lunasrepo/simulsapp/app/thirdpersonview/ThirdPersonSimulation.cpp" "CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o.d"
+  "/Users/vicoluna/lunasrepo/simulsapp/app/three_d/OrbitCamera.cpp" "CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o.d"
+  "/Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation.cpp" "CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o.d"
+  "/Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation3D.cpp" "CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o.d"
+  "/Users/vicoluna/lunasrepo/simulsapp/main.cpp" "CMakeFiles/lunaticgames.dir/main.cpp.o" "gcc" "CMakeFiles/lunaticgames.dir/main.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

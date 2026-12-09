@@ -5,6 +5,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o.d"
   "CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o"
   "CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o.d"
+  "CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o"
+  "CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o.d"
   "CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o"
   "CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o.d"
   "CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o"

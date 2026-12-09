@@ -1,11 +1,11 @@
 {
 	"InstallScripts" : 
 	[
-		"/Users/vicoluna/CLionProjects/lunaticgames/build/cmake_install.cmake",
-		"/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build/cmake_install.cmake",
-		"/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build/raylib/cmake_install.cmake",
-		"/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build/raylib/external/glfw/cmake_install.cmake",
-		"/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build/raylib/external/glfw/src/cmake_install.cmake"
+		"/Users/vicoluna/lunasrepo/simulsapp/build/cmake_install.cmake",
+		"/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build/cmake_install.cmake",
+		"/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build/raylib/cmake_install.cmake",
+		"/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build/raylib/external/glfw/cmake_install.cmake",
+		"/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build/raylib/external/glfw/src/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

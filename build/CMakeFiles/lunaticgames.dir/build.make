@@ -53,10 +53,10 @@ RM = /usr/local/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/vicoluna/CLionProjects/lunaticgames
+CMAKE_SOURCE_DIR = /Users/vicoluna/lunasrepo/simulsapp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/vicoluna/CLionProjects/lunaticgames/build
+CMAKE_BINARY_DIR = /Users/vicoluna/lunasrepo/simulsapp/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/lunaticgames.dir/depend.make
@@ -73,102 +73,116 @@ CMakeFiles/lunaticgames.dir/codegen:
 .PHONY : CMakeFiles/lunaticgames.dir/codegen
 
 CMakeFiles/lunaticgames.dir/main.cpp.o: CMakeFiles/lunaticgames.dir/flags.make
-CMakeFiles/lunaticgames.dir/main.cpp.o: /Users/vicoluna/CLionProjects/lunaticgames/main.cpp
+CMakeFiles/lunaticgames.dir/main.cpp.o: /Users/vicoluna/lunasrepo/simulsapp/main.cpp
 CMakeFiles/lunaticgames.dir/main.cpp.o: CMakeFiles/lunaticgames.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/lunaticgames.dir/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/main.cpp.o -MF CMakeFiles/lunaticgames.dir/main.cpp.o.d -o CMakeFiles/lunaticgames.dir/main.cpp.o -c /Users/vicoluna/CLionProjects/lunaticgames/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/lunaticgames.dir/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/main.cpp.o -MF CMakeFiles/lunaticgames.dir/main.cpp.o.d -o CMakeFiles/lunaticgames.dir/main.cpp.o -c /Users/vicoluna/lunasrepo/simulsapp/main.cpp
 
 CMakeFiles/lunaticgames.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lunaticgames.dir/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/CLionProjects/lunaticgames/main.cpp > CMakeFiles/lunaticgames.dir/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/lunasrepo/simulsapp/main.cpp > CMakeFiles/lunaticgames.dir/main.cpp.i
 
 CMakeFiles/lunaticgames.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lunaticgames.dir/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/CLionProjects/lunaticgames/main.cpp -o CMakeFiles/lunaticgames.dir/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/lunasrepo/simulsapp/main.cpp -o CMakeFiles/lunaticgames.dir/main.cpp.s
 
 CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o: CMakeFiles/lunaticgames.dir/flags.make
-CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o: /Users/vicoluna/CLionProjects/lunaticgames/app/SimulationFactory.cpp
+CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o: /Users/vicoluna/lunasrepo/simulsapp/app/SimulationFactory.cpp
 CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o: CMakeFiles/lunaticgames.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o -MF CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o.d -o CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o -c /Users/vicoluna/CLionProjects/lunaticgames/app/SimulationFactory.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o -MF CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o.d -o CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o -c /Users/vicoluna/lunasrepo/simulsapp/app/SimulationFactory.cpp
 
 CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/CLionProjects/lunaticgames/app/SimulationFactory.cpp > CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/lunasrepo/simulsapp/app/SimulationFactory.cpp > CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.i
 
 CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/CLionProjects/lunaticgames/app/SimulationFactory.cpp -o CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/lunasrepo/simulsapp/app/SimulationFactory.cpp -o CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.s
 
 CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o: CMakeFiles/lunaticgames.dir/flags.make
-CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o: /Users/vicoluna/CLionProjects/lunaticgames/app/three_d/OrbitCamera.cpp
+CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o: /Users/vicoluna/lunasrepo/simulsapp/app/three_d/OrbitCamera.cpp
 CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o: CMakeFiles/lunaticgames.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o -MF CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o.d -o CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o -c /Users/vicoluna/CLionProjects/lunaticgames/app/three_d/OrbitCamera.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o -MF CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o.d -o CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.o -c /Users/vicoluna/lunasrepo/simulsapp/app/three_d/OrbitCamera.cpp
 
 CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/CLionProjects/lunaticgames/app/three_d/OrbitCamera.cpp > CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/lunasrepo/simulsapp/app/three_d/OrbitCamera.cpp > CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.i
 
 CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/CLionProjects/lunaticgames/app/three_d/OrbitCamera.cpp -o CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/lunasrepo/simulsapp/app/three_d/OrbitCamera.cpp -o CMakeFiles/lunaticgames.dir/app/three_d/OrbitCamera.cpp.s
 
 CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o: CMakeFiles/lunaticgames.dir/flags.make
-CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o: /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation.cpp
+CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o: /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation.cpp
 CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o: CMakeFiles/lunaticgames.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o -MF CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o.d -o CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o -c /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o -MF CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o.d -o CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o -c /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation.cpp
 
 CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation.cpp > CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation.cpp > CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.i
 
 CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation.cpp -o CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation.cpp -o CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.s
 
 CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o: CMakeFiles/lunaticgames.dir/flags.make
-CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o: /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation3D.cpp
+CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o: /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation3D.cpp
 CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o: CMakeFiles/lunaticgames.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o -MF CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o.d -o CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o -c /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation3D.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o -MF CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o.d -o CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o -c /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation3D.cpp
 
 CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation3D.cpp > CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation3D.cpp > CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.i
 
 CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation3D.cpp -o CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation3D.cpp -o CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.s
 
 CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o: CMakeFiles/lunaticgames.dir/flags.make
-CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o: /Users/vicoluna/CLionProjects/lunaticgames/app/optics/LaserSimulation.cpp
+CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o: /Users/vicoluna/lunasrepo/simulsapp/app/optics/LaserSimulation.cpp
 CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o: CMakeFiles/lunaticgames.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o -MF CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o.d -o CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o -c /Users/vicoluna/CLionProjects/lunaticgames/app/optics/LaserSimulation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o -MF CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o.d -o CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o -c /Users/vicoluna/lunasrepo/simulsapp/app/optics/LaserSimulation.cpp
 
 CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/CLionProjects/lunaticgames/app/optics/LaserSimulation.cpp > CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/lunasrepo/simulsapp/app/optics/LaserSimulation.cpp > CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.i
 
 CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/CLionProjects/lunaticgames/app/optics/LaserSimulation.cpp -o CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/lunasrepo/simulsapp/app/optics/LaserSimulation.cpp -o CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.s
 
 CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o: CMakeFiles/lunaticgames.dir/flags.make
-CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o: /Users/vicoluna/CLionProjects/lunaticgames/app/optics/LaserSimulation3D.cpp
+CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o: /Users/vicoluna/lunasrepo/simulsapp/app/optics/LaserSimulation3D.cpp
 CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o: CMakeFiles/lunaticgames.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o -MF CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o.d -o CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o -c /Users/vicoluna/CLionProjects/lunaticgames/app/optics/LaserSimulation3D.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o -MF CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o.d -o CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o -c /Users/vicoluna/lunasrepo/simulsapp/app/optics/LaserSimulation3D.cpp
 
 CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/CLionProjects/lunaticgames/app/optics/LaserSimulation3D.cpp > CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/lunasrepo/simulsapp/app/optics/LaserSimulation3D.cpp > CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.i
 
 CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/CLionProjects/lunaticgames/app/optics/LaserSimulation3D.cpp -o CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/lunasrepo/simulsapp/app/optics/LaserSimulation3D.cpp -o CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.s
+
+CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o: CMakeFiles/lunaticgames.dir/flags.make
+CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o: /Users/vicoluna/lunasrepo/simulsapp/app/thirdpersonview/ThirdPersonSimulation.cpp
+CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o: CMakeFiles/lunaticgames.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o -MF CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o.d -o CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o -c /Users/vicoluna/lunasrepo/simulsapp/app/thirdpersonview/ThirdPersonSimulation.cpp
+
+CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/vicoluna/lunasrepo/simulsapp/app/thirdpersonview/ThirdPersonSimulation.cpp > CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.i
+
+CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/vicoluna/lunasrepo/simulsapp/app/thirdpersonview/ThirdPersonSimulation.cpp -o CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.s
 
 # Object files for target lunaticgames
 lunaticgames_OBJECTS = \
@@ -178,7 +192,8 @@ lunaticgames_OBJECTS = \
 "CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o" \
 "CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o" \
 "CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o" \
-"CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o"
+"CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o" \
+"CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o"
 
 # External object files for target lunaticgames
 lunaticgames_EXTERNAL_OBJECTS =
@@ -190,10 +205,11 @@ lunaticgames: CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o
 lunaticgames: CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o
 lunaticgames: CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation.cpp.o
 lunaticgames: CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.o
+lunaticgames: CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o
 lunaticgames: CMakeFiles/lunaticgames.dir/build.make
 lunaticgames: _deps/raylib-build/raylib/libraylib.a
 lunaticgames: CMakeFiles/lunaticgames.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable lunaticgames"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable lunaticgames"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/lunaticgames.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -205,6 +221,6 @@ CMakeFiles/lunaticgames.dir/clean:
 .PHONY : CMakeFiles/lunaticgames.dir/clean
 
 CMakeFiles/lunaticgames.dir/depend:
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/vicoluna/CLionProjects/lunaticgames /Users/vicoluna/CLionProjects/lunaticgames /Users/vicoluna/CLionProjects/lunaticgames/build /Users/vicoluna/CLionProjects/lunaticgames/build /Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles/lunaticgames.dir/DependInfo.cmake "--color=$(COLOR)" lunaticgames
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /Users/vicoluna/lunasrepo/simulsapp /Users/vicoluna/lunasrepo/simulsapp /Users/vicoluna/lunasrepo/simulsapp/build /Users/vicoluna/lunasrepo/simulsapp/build /Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles/lunaticgames.dir/DependInfo.cmake "--color=$(COLOR)" lunaticgames
 .PHONY : CMakeFiles/lunaticgames.dir/depend
 

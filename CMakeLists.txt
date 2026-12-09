@@ -25,6 +25,7 @@ add_executable(lunaticgames
         app/water/WaterSimulation3D.cpp
         app/optics/LaserSimulation.cpp
         app/optics/LaserSimulation3D.cpp
+        app/thirdpersonview/ThirdPersonSimulation.cpp
 )
 
 target_include_directories(lunaticgames PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})

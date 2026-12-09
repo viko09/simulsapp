@@ -2,6 +2,7 @@
 
 #include "app/optics/LaserSimulation.h"
 #include "app/optics/LaserSimulation3D.h"
+#include "app/thirdpersonview/ThirdPersonSimulation.h"
 #include "app/water/WaterSimulation.h"
 #include "app/water/WaterSimulation3D.h"
 
@@ -11,6 +12,7 @@ std::vector<SimulationInfo> availableSimulations() {
             {"water3d", "Water 3D"},
             {"optics", "Mirror & Laser"},
             {"optics3d", "Mirror & Laser 3D"},
+            {"thirdperson", "Third Person"},
     };
 }
 
@@ -26,6 +28,9 @@ std::unique_ptr<Simulation> createSimulation(const std::string& key) {
     }
     if (key == "optics3d") {
         return std::make_unique<LaserSimulation3D>();
+    }
+    if (key == "thirdperson") {
+        return std::make_unique<ThirdPersonSimulation>();
     }
     return nullptr;
 }

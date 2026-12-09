@@ -1,7 +1,7 @@
 CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o: \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/SimulationFactory.cpp \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/SimulationFactory.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/Simulation.h \
+  /Users/vicoluna/lunasrepo/simulsapp/app/SimulationFactory.cpp \
+  /Users/vicoluna/lunasrepo/simulsapp/app/SimulationFactory.h \
+  /Users/vicoluna/lunasrepo/simulsapp/app/Simulation.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/memory \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config_site \
@@ -752,9 +752,10 @@ CMakeFiles/lunaticgames.dir/app/SimulationFactory.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_fsfilcnt_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_types/_nl_item.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdarg \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/optics/LaserSimulation.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/raylib.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/optics/LaserSimulation3D.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/three_d/OrbitCamera.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation3D.h
+  /Users/vicoluna/lunasrepo/simulsapp/app/optics/LaserSimulation.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/raylib.h \
+  /Users/vicoluna/lunasrepo/simulsapp/app/optics/LaserSimulation3D.h \
+  /Users/vicoluna/lunasrepo/simulsapp/app/three_d/OrbitCamera.h \
+  /Users/vicoluna/lunasrepo/simulsapp/app/thirdpersonview/ThirdPersonSimulation.h \
+  /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation.h \
+  /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation3D.h

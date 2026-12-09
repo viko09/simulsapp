@@ -57,10 +57,10 @@ RM = /usr/local/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/vicoluna/CLionProjects/lunaticgames
+CMAKE_SOURCE_DIR = /Users/vicoluna/lunasrepo/simulsapp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/vicoluna/CLionProjects/lunaticgames/build
+CMAKE_BINARY_DIR = /Users/vicoluna/lunasrepo/simulsapp/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -152,16 +152,16 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles /Users/vicoluna/CLionProjects/lunaticgames/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles /Users/vicoluna/lunasrepo/simulsapp/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles 0
 .PHONY : all
 
 # The main codegen target
 codegen: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles /Users/vicoluna/CLionProjects/lunaticgames/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles /Users/vicoluna/lunasrepo/simulsapp/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 codegen
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles 0
 .PHONY : codegen
 
 # The main clean target
@@ -325,6 +325,30 @@ app/optics/LaserSimulation3D.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/lunaticgames.dir/build.make CMakeFiles/lunaticgames.dir/app/optics/LaserSimulation3D.cpp.s
 .PHONY : app/optics/LaserSimulation3D.cpp.s
 
+app/thirdpersonview/ThirdPersonSimulation.o: app/thirdpersonview/ThirdPersonSimulation.cpp.o
+.PHONY : app/thirdpersonview/ThirdPersonSimulation.o
+
+# target to build an object file
+app/thirdpersonview/ThirdPersonSimulation.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lunaticgames.dir/build.make CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.o
+.PHONY : app/thirdpersonview/ThirdPersonSimulation.cpp.o
+
+app/thirdpersonview/ThirdPersonSimulation.i: app/thirdpersonview/ThirdPersonSimulation.cpp.i
+.PHONY : app/thirdpersonview/ThirdPersonSimulation.i
+
+# target to preprocess a source file
+app/thirdpersonview/ThirdPersonSimulation.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lunaticgames.dir/build.make CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.i
+.PHONY : app/thirdpersonview/ThirdPersonSimulation.cpp.i
+
+app/thirdpersonview/ThirdPersonSimulation.s: app/thirdpersonview/ThirdPersonSimulation.cpp.s
+.PHONY : app/thirdpersonview/ThirdPersonSimulation.s
+
+# target to generate assembly for a file
+app/thirdpersonview/ThirdPersonSimulation.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/lunaticgames.dir/build.make CMakeFiles/lunaticgames.dir/app/thirdpersonview/ThirdPersonSimulation.cpp.s
+.PHONY : app/thirdpersonview/ThirdPersonSimulation.cpp.s
+
 app/three_d/OrbitCamera.o: app/three_d/OrbitCamera.cpp.o
 .PHONY : app/three_d/OrbitCamera.o
 
@@ -450,6 +474,9 @@ help:
 	@echo "... app/optics/LaserSimulation3D.o"
 	@echo "... app/optics/LaserSimulation3D.i"
 	@echo "... app/optics/LaserSimulation3D.s"
+	@echo "... app/thirdpersonview/ThirdPersonSimulation.o"
+	@echo "... app/thirdpersonview/ThirdPersonSimulation.i"
+	@echo "... app/thirdpersonview/ThirdPersonSimulation.s"
 	@echo "... app/three_d/OrbitCamera.o"
 	@echo "... app/three_d/OrbitCamera.i"
 	@echo "... app/three_d/OrbitCamera.s"
