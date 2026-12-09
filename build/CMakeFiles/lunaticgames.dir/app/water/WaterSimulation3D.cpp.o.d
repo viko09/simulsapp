@@ -1,9 +1,9 @@
 CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o: \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation3D.cpp \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation3D.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/Simulation.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/three_d/OrbitCamera.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/raylib.h \
+  /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation3D.cpp \
+  /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation3D.h \
+  /Users/vicoluna/lunasrepo/simulsapp/app/Simulation.h \
+  /Users/vicoluna/lunasrepo/simulsapp/app/three_d/OrbitCamera.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/raylib.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_header_macro.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h \
@@ -754,5 +754,5 @@ CMakeFiles/lunaticgames.dir/app/water/WaterSimulation3D.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_fsfilcnt_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_types/_nl_item.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdarg \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/raymath.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/rlgl.h
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/raymath.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/rlgl.h

@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = -D_GLFW_COCOA
 
-C_INCLUDES = -I/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/include -I/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src -I/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build/raylib/external/glfw/src
+C_INCLUDES = -I/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/include -I/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src -I/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build/raylib/external/glfw/src
 
 C_FLAGS = -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith  -g -std=c99 -fPIC -Wall
 

@@ -4,6 +4,6 @@ message(VERBOSE "Executing download step for raylib")
 
 block(SCOPE_FOR VARIABLES)
 
-include("/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles/fc-tmp/raylib/raylib-gitclone.cmake")
+include("/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles/fc-tmp/raylib/raylib-gitclone.cmake")
 
 endblock()

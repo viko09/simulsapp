@@ -1,7 +1,7 @@
 _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/cocoa_init.m.o: \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src/cocoa_init.m \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src/internal.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src/../include/GLFW/glfw3.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src/cocoa_init.m \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src/internal.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src/../include/GLFW/glfw3.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/stddef.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_header_macro.h \
@@ -32,9 +32,9 @@ _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/cocoa_init.m.o: 
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_uintptr_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_types/_intmax_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_types/_uintmax_t.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src/platform.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src/null_platform.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src/cocoa_platform.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src/platform.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src/null_platform.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src/cocoa_platform.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Headers/Carbon.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Headers/CoreServices.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CoreFoundation.h \
@@ -1431,14 +1431,14 @@ _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/cocoa_init.m.o: 
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSLightweightMigrationStage.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSManagedObjectModelReference.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSCoreDataCoreSpotlightDelegate.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src/null_joystick.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src/cocoa_joystick.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src/null_joystick.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src/cocoa_joystick.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOKit.framework/Headers/IOCFPlugIn.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src/posix_thread.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src/posix_thread.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/pthread.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/pthread/sched.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/pthread/pthread_impl.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/pthread/qos.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src/cocoa_time.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/src/../include/GLFW/glfw3native.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src/cocoa_time.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/src/../include/GLFW/glfw3native.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/crt_externs.h

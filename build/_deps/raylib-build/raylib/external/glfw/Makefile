@@ -57,10 +57,10 @@ RM = /usr/local/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/vicoluna/CLionProjects/lunaticgames
+CMAKE_SOURCE_DIR = /Users/vicoluna/lunasrepo/simulsapp
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/vicoluna/CLionProjects/lunaticgames/build
+CMAKE_BINARY_DIR = /Users/vicoluna/lunasrepo/simulsapp/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -68,7 +68,7 @@ CMAKE_BINARY_DIR = /Users/vicoluna/CLionProjects/lunaticgames/build
 # Special rule for the target package
 package: preinstall
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Run CPack packaging tool..."
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && /usr/local/bin/cpack --config ./CPackConfig.cmake
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && /usr/local/bin/cpack --config ./CPackConfig.cmake
 .PHONY : package
 
 # Special rule for the target package
@@ -78,7 +78,7 @@ package/fast: package
 # Special rule for the target package_source
 package_source:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Run CPack packaging tool for source..."
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && /usr/local/bin/cpack --config ./CPackSourceConfig.cmake
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && /usr/local/bin/cpack --config ./CPackSourceConfig.cmake
 .PHONY : package_source
 
 # Special rule for the target package_source
@@ -152,21 +152,21 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && $(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build/raylib/external/glfw//CMakeFiles/progress.marks
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/raylib-build/raylib/external/glfw/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles 0
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && $(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build/raylib/external/glfw//CMakeFiles/progress.marks
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/raylib-build/raylib/external/glfw/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles 0
 .PHONY : all
 
 # The main codegen target
 codegen: cmake_check_build_system
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && $(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-build/raylib/external/glfw//CMakeFiles/progress.marks
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/raylib-build/raylib/external/glfw/codegen
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles 0
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && $(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-build/raylib/external/glfw//CMakeFiles/progress.marks
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/raylib-build/raylib/external/glfw/codegen
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles 0
 .PHONY : codegen
 
 # The main clean target
 clean:
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/raylib-build/raylib/external/glfw/clean
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/raylib-build/raylib/external/glfw/clean
 .PHONY : clean
 
 # The main clean target
@@ -175,17 +175,17 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/raylib-build/raylib/external/glfw/preinstall
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/raylib-build/raylib/external/glfw/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/raylib-build/raylib/external/glfw/preinstall
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/raylib-build/raylib/external/glfw/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Help Target
@@ -214,6 +214,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /Users/vicoluna/CLionProjects/lunaticgames/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /Users/vicoluna/lunasrepo/simulsapp/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

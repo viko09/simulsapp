@@ -1,9 +1,9 @@
-\\ Raylib - A simple and easy-to-use library to enjoy videogames programming
+// Raylib - A simple and easy-to-use library to enjoy videogames programming
 #include "raylib.h"
-\\ Simulation framework used in game engine development
+// Simulation framework used in game engine development
 #include "app/SimulationFactory.h"
 
-\\ Standard library headers
+// Standard library headers
 #include <algorithm>
 #include <memory>
 #include <string>

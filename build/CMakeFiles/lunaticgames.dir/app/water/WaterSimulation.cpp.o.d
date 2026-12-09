@@ -1,7 +1,7 @@
 CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o: \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation.cpp \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/water/WaterSimulation.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/app/Simulation.h \
+  /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation.cpp \
+  /Users/vicoluna/lunasrepo/simulsapp/app/water/WaterSimulation.h \
+  /Users/vicoluna/lunasrepo/simulsapp/app/Simulation.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/vector \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config_site \
@@ -752,4 +752,4 @@ CMakeFiles/lunaticgames.dir/app/water/WaterSimulation.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_fsfilcnt_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_types/_nl_item.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdarg \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/raylib.h
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/raylib.h

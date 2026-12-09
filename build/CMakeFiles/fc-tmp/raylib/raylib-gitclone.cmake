@@ -3,11 +3,11 @@
 
 cmake_minimum_required(VERSION ${CMAKE_VERSION}) # this file comes with cmake
 
-if(EXISTS "/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles/fc-stamp/raylib/raylib-gitclone-lastrun.txt" AND EXISTS "/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles/fc-stamp/raylib/raylib-gitinfo.txt" AND
-  "/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles/fc-stamp/raylib/raylib-gitclone-lastrun.txt" IS_NEWER_THAN "/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles/fc-stamp/raylib/raylib-gitinfo.txt")
+if(EXISTS "/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles/fc-stamp/raylib/raylib-gitclone-lastrun.txt" AND EXISTS "/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles/fc-stamp/raylib/raylib-gitinfo.txt" AND
+  "/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles/fc-stamp/raylib/raylib-gitclone-lastrun.txt" IS_NEWER_THAN "/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles/fc-stamp/raylib/raylib-gitinfo.txt")
   message(VERBOSE
     "Avoiding repeated git clone, stamp file is up to date: "
-    "'/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles/fc-stamp/raylib/raylib-gitclone-lastrun.txt'"
+    "'/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles/fc-stamp/raylib/raylib-gitclone-lastrun.txt'"
   )
   return()
 endif()
@@ -22,12 +22,12 @@ else()
 endif()
 
 execute_process(
-  COMMAND ${CMAKE_COMMAND} -E rm -rf "/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src"
+  COMMAND ${CMAKE_COMMAND} -E rm -rf "/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
 if(error_code)
-  message(FATAL_ERROR "Failed to remove directory: '/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src'")
+  message(FATAL_ERROR "Failed to remove directory: '/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src'")
 endif()
 
 # try the clone 1 + N times in case there is an odd git clone issue
@@ -42,7 +42,7 @@ while(error_code AND number_of_tries LESS ${max_tries})
   execute_process(
     COMMAND "/usr/local/bin/git"
             clone --no-checkout --depth 1 --no-single-branch --config "advice.detachedHead=false" "https://github.com/raysan5/raylib.git" "raylib-src"
-    WORKING_DIRECTORY "/Users/vicoluna/CLionProjects/lunaticgames/build/_deps"
+    WORKING_DIRECTORY "/Users/vicoluna/lunasrepo/simulsapp/build/_deps"
     RESULT_VARIABLE error_code
     ${maybe_show_command}
   )
@@ -58,7 +58,7 @@ endif()
 execute_process(
   COMMAND "/usr/local/bin/git"
           checkout "5.5" --
-  WORKING_DIRECTORY "/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src"
+  WORKING_DIRECTORY "/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
@@ -71,22 +71,22 @@ if(init_submodules)
   execute_process(
     COMMAND "/usr/local/bin/git" 
             submodule update --recursive --init 
-    WORKING_DIRECTORY "/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src"
+    WORKING_DIRECTORY "/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src"
     RESULT_VARIABLE error_code
     ${maybe_show_command}
   )
 endif()
 if(error_code)
-  message(FATAL_ERROR "Failed to update submodules in: '/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src'")
+  message(FATAL_ERROR "Failed to update submodules in: '/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src'")
 endif()
 
 # Complete success, update the script-last-run stamp file:
 #
 execute_process(
-  COMMAND ${CMAKE_COMMAND} -E copy "/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles/fc-stamp/raylib/raylib-gitinfo.txt" "/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles/fc-stamp/raylib/raylib-gitclone-lastrun.txt"
+  COMMAND ${CMAKE_COMMAND} -E copy "/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles/fc-stamp/raylib/raylib-gitinfo.txt" "/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles/fc-stamp/raylib/raylib-gitclone-lastrun.txt"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
 if(error_code)
-  message(FATAL_ERROR "Failed to copy script-last-run stamp file: '/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles/fc-stamp/raylib/raylib-gitclone-lastrun.txt'")
+  message(FATAL_ERROR "Failed to copy script-last-run stamp file: '/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles/fc-stamp/raylib/raylib-gitclone-lastrun.txt'")
 endif()

@@ -3,9 +3,9 @@
 # No other meaning or use of this file is supported.
 
 method=git
-command=/usr/local/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles/fc-tmp/raylib/raylib-gitclone.cmake
-source_dir=/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src
-work_dir=/Users/vicoluna/CLionProjects/lunaticgames/build/_deps
+command=/usr/local/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles/fc-tmp/raylib/raylib-gitclone.cmake
+source_dir=/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src
+work_dir=/Users/vicoluna/lunasrepo/simulsapp/build/_deps
 repository=https://github.com/raysan5/raylib.git
 remote=origin
 init_submodules=TRUE

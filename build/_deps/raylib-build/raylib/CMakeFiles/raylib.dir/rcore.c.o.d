@@ -1,6 +1,6 @@
 _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rcore.c.o: \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/rcore.c \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/raylib.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/rcore.c \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/raylib.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_header_macro.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h \
@@ -9,8 +9,8 @@ _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rcore.c.o: \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___va_copy.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_copy.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdbool.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/config.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/utils.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/config.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/utils.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/stdlib.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_stdlib.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/Availability.h \
@@ -109,12 +109,12 @@ _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rcore.c.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_time_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_timespec.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/math.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/rlgl.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glad.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/raymath.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/rgestures.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/rcamera.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/msf_gif.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/rlgl.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glad.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/raymath.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/rgestures.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/rcamera.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/msf_gif.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/stddef.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_header_macro.h \
@@ -128,18 +128,18 @@ _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rcore.c.o: \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/xmmintrin.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/mmintrin.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/mm_malloc.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/sinfl.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/sinfl.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/assert.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_assert.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/_static_assert.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/sdefl.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/sdefl.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/limits.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/limits.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/machine/limits.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/i386/limits.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/i386/_limits.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/syslimits.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/rprand.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/rprand.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/mach-o/dyld.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/mach-o/loader.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/mach/machine.h \
@@ -193,6 +193,6 @@ _deps/raylib-build/raylib/CMakeFiles/raylib.dir/rcore.c.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_select.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_uuid_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/gethostuuid.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/platforms/rcore_desktop_glfw.c \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/include/GLFW/glfw3.h \
-  /Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src/src/external/glfw/include/GLFW/glfw3native.h
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/platforms/rcore_desktop_glfw.c \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/include/GLFW/glfw3.h \
+  /Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src/src/external/glfw/include/GLFW/glfw3native.h

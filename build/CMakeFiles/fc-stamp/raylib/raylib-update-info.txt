@@ -2,6 +2,6 @@
 # The patch step will be re-executed if anything in this file changes.
 # No other meaning or use of this file is supported.
 
-command (connected)=/usr/local/bin/cmake;-Dcan_fetch=YES;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles/fc-tmp/raylib/raylib-gitupdate.cmake
-command (disconnected)=/usr/local/bin/cmake;-Dcan_fetch=NO;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/Users/vicoluna/CLionProjects/lunaticgames/build/CMakeFiles/fc-tmp/raylib/raylib-gitupdate.cmake
-work_dir=/Users/vicoluna/CLionProjects/lunaticgames/build/_deps/raylib-src
+command (connected)=/usr/local/bin/cmake;-Dcan_fetch=YES;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles/fc-tmp/raylib/raylib-gitupdate.cmake
+command (disconnected)=/usr/local/bin/cmake;-Dcan_fetch=NO;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/Users/vicoluna/lunasrepo/simulsapp/build/CMakeFiles/fc-tmp/raylib/raylib-gitupdate.cmake
+work_dir=/Users/vicoluna/lunasrepo/simulsapp/build/_deps/raylib-src
